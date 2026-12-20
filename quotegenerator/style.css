@@ -1,0 +1,368 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #faf8ff;
+    color: #302744;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #7652a8;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514566;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a16ed1;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 85px;
+    background: linear-gradient(135deg, #eee5ff, #fce8f2);
+}
+
+.welcome {
+    color: #875bb5;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #493566;
+}
+
+.hero-description {
+    max-width: 600px;
+    margin: auto;
+    color: #6e627d;
+    font-size: 17px;
+}
+
+
+/* =================================
+   DAILY QUOTE
+================================= */
+
+.daily-quote {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.daily-quote h2 {
+    color: #5d4380;
+    margin-bottom: 25px;
+}
+
+.quote-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(90, 60, 120, 0.08);
+    border-left: 5px solid #a77bd1;
+}
+
+#daily-quote-text {
+    font-size: 23px;
+    font-style: italic;
+    color: #55416f;
+    margin-bottom: 15px;
+}
+
+#daily-quote-author {
+    color: #9875b7;
+    font-weight: bold;
+}
+
+
+/* =================================
+   CATEGORIES
+================================= */
+
+.categories {
+    padding: 65px 8%;
+    text-align: center;
+    background: #f4effb;
+}
+
+.categories h2 {
+    font-size: 30px;
+    color: #513b70;
+    margin-bottom: 8px;
+}
+
+.categories > p {
+    color: #81738e;
+    margin-bottom: 35px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    background: white;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    padding: 30px 20px;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #7652a8;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    border-color: #b99bd9;
+    box-shadow: 0 8px 20px rgba(90, 60, 120, 0.10);
+}
+
+.category-card h3 {
+    font-size: 19px;
+    margin: 10px 0;
+    color: #513b70;
+}
+
+.category-card p {
+    font-size: 14px;
+    color: #82758e;
+}
+
+
+/* =================================
+   RANDOM QUOTE SECTION
+================================= */
+
+.random-section {
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.random-section h2 {
+    color: #513b70;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.quote-display {
+    max-width: 850px;
+    margin: auto;
+    background: linear-gradient(135deg, #7652a8, #b17bc8);
+    color: white;
+    padding: 55px 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(90, 60, 120, 0.15);
+}
+
+#quote-text {
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+#quote-author {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #f1e7ff;
+    font-weight: bold;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.quote-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.quote-buttons button {
+    border: none;
+    border-radius: 25px;
+    padding: 13px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#new-quote-btn {
+    background: white;
+    color: #7652a8;
+}
+
+#copy-quote-btn {
+    background: #f1e8ff;
+    color: #68448f;
+}
+
+#favorite-btn {
+    background: #ffe8f0;
+    color: #a34c75;
+}
+
+.quote-buttons button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+
+/* =================================
+   FAVOURITES
+================================= */
+
+.favorites {
+    padding: 65px 8%;
+    text-align: center;
+    background: #f4effb;
+}
+
+.favorites h2 {
+    color: #513b70;
+    margin-bottom: 25px;
+}
+
+#favorites-list {
+    max-width: 800px;
+    margin: auto;
+}
+
+.favorite-item {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(90, 60, 120, 0.06);
+}
+
+.favorite-item p {
+    color: #5b4772;
+    font-style: italic;
+}
+
+.favorite-item button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #ffe8f0;
+    border: none;
+    border-radius: 15px;
+    color: #a34c75;
+    cursor: pointer;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #493566;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-card {
+        padding: 25px;
+    }
+
+    .quote-display {
+        padding: 35px 20px;
+    }
+
+    #quote-text {
+        font-size: 20px;
+    }
+
+    .quote-buttons {
+        flex-direction: column;
+    }
+
+    .quote-buttons button {
+        width: 100%;
+    }
+}
